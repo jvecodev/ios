@@ -1,6 +1,17 @@
-# Guia de estudo Exercicios de Swift
-____
+# 📚 Guia de Estudo — Exercícios de Swift
 
-Básico ao intermediario
+Este repositório contém exercícios de **Swift** voltados para aprendizado **do nível básico ao intermediário**.
 
-[Acessar Guia](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics/)
+
+
+---
+
+🔗 [The Swift Programming Language – Basics](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics/)
+
+---
+
+1. Instale o Swift na sua máquina
+2. Compile o arquivo:
+
+```bash
+swift nome_do_arquivo.swift
